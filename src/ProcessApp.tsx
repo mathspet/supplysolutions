@@ -314,6 +314,9 @@ export default function ProcessApp() {
           </div>
           <div className="pt-8 border-t border-white/5 text-center text-[#94A3B8] text-sm">
             &copy; 2026 M&D Supply Solutions. All rights reserved.
+            <div className="mt-2 text-[10px] opacity-60 leading-relaxed">
+              M&D Supply Solutions Limited. Registered in Scotland. Company No. SC593537. Registered office: 46 Colinton Mains Crescent, Edinburgh, EH13 9DD.
+            </div>
           </div>
         </div>
       </footer>
